@@ -168,3 +168,5 @@ Merlin's caveats apply here, too - i.e., your milage may vary..
   one kick 10,000 times.” - Bruce Lee
 - "A wealth of information creates a poverty of attention." - 
   [Herbert Simon](https://www.iecodesign.com/blog/2025/8/4/information-and-attention)
+- "Nostalgia never existed." - saw a on t-shirt.
+- "Work is what horses die of." - Aleksandr Solzhenitsyn via [Ryan Holiday](https://ryanholiday.net/ryan-holiday-books/)
