@@ -170,3 +170,4 @@ Merlin's caveats apply here, too - i.e., your milage may vary..
   [Herbert Simon](https://www.iecodesign.com/blog/2025/8/4/information-and-attention)
 - "Nostalgia never existed." - saw a on t-shirt.
 - "Work is what horses die of." - Aleksandr Solzhenitsyn via [Ryan Holiday](https://ryanholiday.net/ryan-holiday-books/)
+- "Read Strunk and White, and talk like a <deleted>  adult." - [Merlin Mann](https://relay.fm/mpu/860)
