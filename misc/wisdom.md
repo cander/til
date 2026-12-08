@@ -171,3 +171,7 @@ Merlin's caveats apply here, too - i.e., your milage may vary..
 - "Nostalgia never existed." - saw a on t-shirt.
 - "Work is what horses die of." - Aleksandr Solzhenitsyn via [Ryan Holiday](https://ryanholiday.net/ryan-holiday-books/)
 - "Read Strunk and White, and talk like a <deleted>  adult." - [Merlin Mann](https://relay.fm/mpu/860)
+- "No one can make you feel inferior without your consent." - Elanor Roosevelt
+  (via [Espresso](https://myaccount.economist.com/s/article/what-is-the-economist-espresso))
+- "The merit in all things lies in their difficulty." - Alexandre Dumas
+  (via [Espresso](https://myaccount.economist.com/s/article/what-is-the-economist-espresso))
