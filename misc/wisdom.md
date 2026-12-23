@@ -175,3 +175,5 @@ Merlin's caveats apply here, too - i.e., your milage may vary..
   (via [Espresso](https://myaccount.economist.com/s/article/what-is-the-economist-espresso))
 - "The merit in all things lies in their difficulty." - Alexandre Dumas
   (via [Espresso](https://myaccount.economist.com/s/article/what-is-the-economist-espresso))
+- "So if you're looking for a shortcut that lets you skip the discomfort,
+  you're fucked." - Arnold Schwarzenegger
