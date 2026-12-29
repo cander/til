@@ -177,3 +177,5 @@ Merlin's caveats apply here, too - i.e., your milage may vary..
   (via [Espresso](https://myaccount.economist.com/s/article/what-is-the-economist-espresso))
 - "So if you're looking for a shortcut that lets you skip the discomfort,
   you're fucked." - Arnold Schwarzenegger
+- "Buy less. Choose well. Make it last. Quality, no quantity." - Vivienne Westwood
+  (via [Espresso](https://myaccount.economist.com/s/article/what-is-the-economist-espresso))
